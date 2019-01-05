@@ -1,0 +1,9 @@
+## To set up the numbers you have to follow these steps:
+
+1. Where you apply damage to an actor add a spawn actor node and select DamageText as class.<br/>
+![Node](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/node.PNG)<br/>
+2. Connect the dealt damage to Damage, if the hit was a crit to IsCrit and the color you want the numbers to be to Color.
+#### This is enough to make it work with the default setup.
+***
+3. Inside the DamageText actor blueprint set up the format of the text and the target location of the numbers.<br/>
+![Variables](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/variables1.PNG)
