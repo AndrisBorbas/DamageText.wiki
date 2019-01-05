@@ -7,4 +7,5 @@
 #### This is enough to make it work with the default setup.
 ***
 3. Inside the DamageText actor blueprint set up the format of the text and the target location of the numbers.<br/>
-![Variables](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/variables1.PNG)
+![Variables](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/variables1.PNG)<br/>
+4. Inside HW_3DDamageNumbers widget blueprint change TB_DamageText's style and animations to your liking.
