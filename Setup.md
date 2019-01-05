@@ -2,7 +2,7 @@
 
 1. Where you apply damage to an actor add a spawn actor node and select DamageText as class.<br/>
 ![Node](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/node.PNG)<br/>
-2. Connect the dealt damage to Damage, if the hit was a crit to IsCrit and the color you want the numbers to be to Color. <br/>Example from the TwinStick shooter project template, this was added into TwinStickProjectile.
+2. Connect the dealt damage to Damage, if the hit was a crit to IsCrit and the color you want the numbers to be to Color. <br/>Example from the TwinStick shooter project template, this was added into TwinStickProjectile:
 ![Example](https://github.com/AndrisBorbas/DamageText/blob/master/Resources/example.PNG)
 #### This is enough to make it work with the default setup.
 ***
